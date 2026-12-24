@@ -2,9 +2,9 @@
   "name": "@shellff/api",
   "private": true,
   "scripts": {
-    "start": "node dist/main.js",
-    "start:dev": "nest start --watch",
-    "build": "nest build",
+    "start": "node initiate && node dist/main.js",
+    "start:dev": "node initiate && nest start --watch",
+    "build": "node initiate && nest build",
     "lint": "eslint \"src/**/*.{ts,tsx}\"",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

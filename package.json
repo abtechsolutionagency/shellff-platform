@@ -8,10 +8,10 @@
     "test": "turbo run test",
     "lint:binaries": "node ./scripts/lint-binaries.mjs",
     "generate:fixtures": "node ./scripts/generate-binary-fixtures.mjs && pnpm --filter @shellff/web generate:fixtures",
-    "build": "turbo run build",
-    "dev:web": "pnpm --filter @shellff/web dev",
-    "dev:api": "pnpm --filter @shellff/api start:dev",
-    "dev:mobile": "pnpm --filter @shellff/mobile start"
+    "build": "node initiate && turbo run build",
+    "dev:web": "node initiate && pnpm --filter @shellff/web dev",
+    "dev:api": "node initiate && pnpm --filter @shellff/api start:dev",
+    "dev:mobile": "node initiate && pnpm --filter @shellff/mobile start"
   },
   "devDependencies": {
     "@eslint/js": "^8.57.0",
